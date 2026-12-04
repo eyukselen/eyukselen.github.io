@@ -16,7 +16,7 @@
 [![Python Versions](https://img.shields.io/pypi/pyversions/eprofiler)](https://pypi.org/project/eprofiler/)
 [![License](https://img.shields.io/badge/license-MIT-orange.svg)](https://opensource.org/licenses/MIT)
 
-### // playground:
+### // playground
 * **[NeoDB](https://github.com/eyukselen/neodb)** : Just started it because NeoDb name was available. An experimental Python key-value store with indexing capabilities. A place to explore database design and implementation.
 
 [![PyPI - Version](https://img.shields.io/pypi/v/neodb?color=blue)](https://pypi.org/project/neodb/) 

@@ -1,0 +1,24 @@
+# emre.one
+
+> My personal space for projects and future ideas.
+
+Personal site of Emre Yukselen — Interested in all things data
+Live site: https://emre.one
+
+## Active Projects
+
+- [call-limiter](https://github.com/eyukselen/call-limiter): A thread-safe Python rate limiter supporting fixed-window burst and drip pacing modes with builtin retry. Available on [PyPI](https://pypi.org/project/call-limiter/), docs at [call-limiter.readthedocs.io](https://call-limiter.readthedocs.io).
+- [eprofiler](https://github.com/eyukselen/eprofiler): A lightweight, zero-dependency toolkit to monitor execution of functions or code blocks. Available on [PyPI](https://pypi.org/project/eprofiler/), docs at [eprofiler.readthedocs.io](https://eprofiler.readthedocs.io).
+
+## Playground
+
+- [NeoDB](https://github.com/eyukselen/neodb): An experimental Python key-value store with indexing capabilities — a place to explore database design and implementation. Available on [PyPI](https://pypi.org/project/neodb/), docs at [neodb.readthedocs.io](https://neodb.readthedocs.io).
+
+## Past Ideas
+
+- [ete - Text Editor](https://github.com/eyukselen/ete): A cross-platform text editor for Linux, macOS, and Windows. Some ideas are worth keeping around, even when they aren't actively developed.
+
+## Links
+
+- [GitHub](https://github.com/eyukselen)
+- [LinkedIn](https://www.linkedin.com/in/emreyukselen/)

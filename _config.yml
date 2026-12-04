@@ -1,5 +1,19 @@
 theme: jekyll-theme-hacker
 title: "emre.one"
 description: "My personal space for projects and future ideas"
+url: "https://emre.one"
 show_downloads: false
-google_analytics:
+
+plugins:
+  - jekyll-seo-tag
+
+social:
+  name: Emre Yukselen
+  links:
+    - https://github.com/eyukselen
+    - https://www.linkedin.com/in/emreyukselen/
+defaults:
+  - scope:
+      path: ""
+    values:
+      title: "emre.one"
