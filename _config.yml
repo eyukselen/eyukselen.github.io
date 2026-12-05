@@ -12,6 +12,7 @@ social:
   links:
     - https://github.com/eyukselen
     - https://www.linkedin.com/in/emreyukselen/
+
 defaults:
   - scope:
       path: ""
