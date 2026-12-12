@@ -1,7 +1,6 @@
 ---
 layout: default
 title: "emre.one"
-show_posts: true
 permalink: /
 ---
 
