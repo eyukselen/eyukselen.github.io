@@ -1,3 +1,10 @@
+---
+layout: default
+title: "emre.one"
+show_posts: true
+permalink: /
+---
+
 ### // active_projects
 
 * **[call-limiter](https://github.com/eyukselen/call-limiter)** :  A thread-safe Python rate limiter supporting fixed-window burst and drip pacing modes with builtin retry. 
