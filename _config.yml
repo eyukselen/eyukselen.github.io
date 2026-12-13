@@ -18,3 +18,8 @@ defaults:
       path: ""
     values:
       title: "emre.one"
+  - scope:
+      type: "posts"
+    values:
+      layout: "post"
+      permalink: /blog/:title/
