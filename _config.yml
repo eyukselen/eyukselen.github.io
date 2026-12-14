@@ -23,3 +23,7 @@ defaults:
     values:
       layout: "post"
       permalink: /blog/:title/
+  - scope:
+      path: "blog"
+    values:
+      layout: blog_post
