@@ -1,11 +1,15 @@
 theme: jekyll-theme-hacker
 title: "emre.one"
-description: "Projects and future ideas"
+description: "Projects and ideas"
 url: "https://emre.one"
 show_downloads: false
 
 plugins:
   - jekyll-seo-tag
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+  - jekyll-readme-index
 
 social:
   name: Emre Yukselen
@@ -17,7 +21,7 @@ defaults:
   - scope:
       path: ""
     values:
-      title: "emre.one"
+      layout: default
   - scope:
       type: "posts"
     values:

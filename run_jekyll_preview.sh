@@ -14,12 +14,6 @@ gem "jekyll-readme-index"
 gem "webrick"
 EOF
 
-    cat > /tmp/local.yml <<EOF
-plugins:
-  - jekyll-seo-tag
-  - jekyll-readme-index
-EOF
-
     BUNDLE_GEMFILE=/tmp/Gemfile bundle install
 
     BUNDLE_GEMFILE=/tmp/Gemfile bundle exec jekyll -v
@@ -27,6 +21,5 @@ EOF
     BUNDLE_GEMFILE=/tmp/Gemfile bundle exec jekyll serve \
       --host 0.0.0.0 \
       --port 4000 \
-      --config _config.yml,/tmp/local.yml \
       --baseurl ""
   '
