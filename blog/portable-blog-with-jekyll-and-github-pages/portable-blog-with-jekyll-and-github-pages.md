@@ -2,7 +2,7 @@
 date: 2026-12-16
 ---
 
-# Simplicity Over Elegance: A Portable Blog You Can Set Up in a Few Hours
+# A Portable Blog You Can Set Up in a Few Hours
 
 *Using Jekyll and GitHub Pages without letting the tool dictate how your content is organized.* This article focuses on 
 the method, not a guide on how to configure Jekyll with github-pages.
