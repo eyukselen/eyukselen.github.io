@@ -4,6 +4,10 @@ description: "Projects and ideas"
 url: "https://emre.one"
 show_downloads: false
 
+# README.md is rendered as the homepage (handled by jekyll-readme-index)
+readme_index:
+  enabled: true
+
 plugins:
   - jekyll-seo-tag
   - jekyll-optional-front-matter
@@ -23,11 +27,10 @@ defaults:
     values:
       layout: default
   - scope:
-      type: "posts"
-    values:
-      layout: "post"
-      permalink: /blog/:title/
-  - scope:
       path: "blog"
     values:
       layout: blog_post
+
+exclude:
+  - articles
+  - run_jekyll_preview.sh
